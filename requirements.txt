@@ -1,0 +1,2 @@
+playwright==1.65.3
+flask>=3.0
